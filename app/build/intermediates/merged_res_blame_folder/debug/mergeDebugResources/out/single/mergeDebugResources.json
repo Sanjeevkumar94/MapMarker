@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_baseline_login_24.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\baseline_login_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_baseline_map_24.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\baseline_map_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_baseline_format_list_bulleted_24.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\baseline_format_list_bulleted_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_marker.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\marker.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-debug-63:\\drawable_google.jpg.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.0-milestone-1\\com.mapmarker.app-main-65:\\drawable\\google.jpg"
+    }
+]
